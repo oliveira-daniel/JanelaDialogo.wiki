@@ -1,0 +1,1 @@
+Aqui deve ser descrito as principais funcionalidades do projeto.
